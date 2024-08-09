@@ -12,7 +12,7 @@ This request is used to add a new income record to the system. The request body 
 `{
    "inputId": 105,
    "inputDate": "08/08/2024 23:07:00",
-   "state": 1,
+   "status": 1,
    "incomeForm": 1,
    "tipForm": 1,
    "concept": "cena 1 persona",
@@ -29,7 +29,7 @@ Field Name | Type | Description
 -- | -- | --
 inputId | Integer | The unique identifier for the input record.
 inputDate | String | The date and time of the income record, formatted as "MM/DD/YYYY HH:mm:ss".
-state | Integer | The current state of the income record. This could be an enum or a status code.
+status | Integer | The current status of the income record. This could be an enum or a status code.
 incomeForm | Integer | The type of income form. This references a code or ID from the PaymentType table.
 tipForm | Integer | The type of tip form. This references a code or ID from the PaymentType table.
 concept | String | A brief description or concept associated with the income (e.g., "cena 1 persona").
