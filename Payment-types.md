@@ -1,8 +1,11 @@
 Summary
-Table Name: PaymentType
-Purpose: Stores identifiers and titles for different payment methods.
-Columns: id_payment (INT), title (VARCHAR).
-Usage: Normalizes payment method data across the system.
+> Table Name: PaymentType
+
+> Purpose: Stores identifiers and titles for different payment methods.
+
+> Columns: id_payment (INT), title (VARCHAR).
+
+> Usage: Normalizes payment method data across the system.
 
 <!--StartFragment-->
 Column Name | Data Type | Description
