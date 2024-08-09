@@ -7,6 +7,8 @@ Summary
 
 > Usage: Normalizes payment method data across the system.
 
+## Table description
+
 <!--StartFragment-->
 Column Name | Data Type | Description
 -- | -- | --
@@ -15,7 +17,7 @@ title | VARCHAR | The name of the payment method.
 
 <!--EndFragment-->
 
-
+## Table codes
 
 <!--StartFragment-->
 id_payment | title
