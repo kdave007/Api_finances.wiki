@@ -8,7 +8,7 @@ POST /api/addIncome
 > Purpose
 This request is used to add a new income record to the system. The request body must be a JSON object that adheres to the following schema.
 
-## Example Schema:
+## Example Schema
 `{
    "inputId": 105,
    "inputDate": "08/08/2024 23:07:00",
