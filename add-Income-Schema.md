@@ -22,7 +22,7 @@ This request is used to add a new income record to the system. The request body 
  }`
 
 
-
+## Fields
 
 <!--StartFragment-->
 Field Name | Type | Description
